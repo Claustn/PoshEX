@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "PoshEx (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "PoshEx (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

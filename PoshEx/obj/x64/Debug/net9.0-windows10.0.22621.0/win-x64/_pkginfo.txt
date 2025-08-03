@@ -1,0 +1,1 @@
+C:\source\PoshEX\PoshEx\bin\x64\Debug\net9.0-windows10.0.22621.0\win-x64\AppPackages\PoshEx_0.0.1.0_x64_Debug_Test\PoshEx_0.0.1.0_x64_Debug.msix
